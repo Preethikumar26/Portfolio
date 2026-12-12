@@ -1,0 +1,864 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Preethi Portfolio</title>
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ================= SPLASH SCREEN ================= -->
+    <div class="splash-screen" id="splashScreen">
+      <div class="splash-inner">
+        <div class="splash-logo">Preethi...!!</div>
+        <p class="splash-sub">Loading...</p>
+      </div>
+    </div>
+
+    <!-- ================= NAVBAR ================= -->
+    <div class="nav">
+      <div class="logo">Preethi K</div>
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="theme-toggle">
+        <input type="checkbox" id="themeToggle" />
+        <label for="themeToggle">
+          <i class="fa-solid fa-sun"></i>
+          <i class="fa-solid fa-moon"></i>
+        </label>
+      </div>
+    </div>
+
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero" id="home">
+      <div class="hero-left">
+        <h4> Welcome...!!</h4>
+        <h1>Hi, I'm <span>Preethi K</span></h1>
+        <div class="quote-carousel">
+          <blockquote class="quote-slide active">
+            Real success is having people who support you, work that fulfills
+            you, and growing personally and professionally while staying happy
+            and peaceful within.
+          </blockquote>
+          <div class="quote-dots">
+            <span class="quote-dot active"></span>
+          </div>
+        </div>
+        <p>
+          Aspiring AI and Data Science professional, where curiosity meets
+          intelligence and ideas take shape through code and data.
+        </p>
+        <a href="Preethi_K.pdf" class="btn" download="Preethi_K.pdf">
+          <i class="fa-solid fa-download"></i> Download Resume
+        </a>
+      </div>
+      <div class="hero-right">
+        <div class="hero-photo-frame" aria-label="Preethi K profile photo">
+          <img
+            class="hero-photo"
+            src="mee.jpeg"
+            alt="Preethi K"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT SECTION ================= -->
+    <section class="section" id="about">
+      <h2>The Person Behind the Work</h2>
+      <div class="about-content">
+        <div class="about-text">
+          <p class="about-quote">
+            "It’s an ongoing journey, shaped by how you show up each day and how
+            you embrace the present."
+          </p>
+          <p>
+            I'm someone who enjoys the process of becoming better, not just in
+            what I build, but in how I think and approach things. My interest in
+            technology grew from curiosity, and over time, it has become a way
+            for me to create meaningful and practical solutions.
+          </p>
+          <p>
+            I like working on problems that require both clarity and creativity,
+            where small ideas slowly turn into something real. Along the way, I
+            spend time practicing problem-solving on
+            <strong>LeetCode</strong> and improving my communication, because I
+            believe growth isn't only technical, it's also about how well you
+            think and express.
+          </p>
+          <p>
+            I'm continuously learning, exploring, and refining myself, with a
+            focus on building things that have purpose. My goal is to grow both
+            <strong>professionally</strong> and <strong>personally</strong>,
+            while doing work that feels meaningful.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EDUCATION SECTION ================= -->
+    <section class="section" id="education">
+      <h2><i class="fa-solid fa-graduation-cap"></i> Educational Path</h2>
+      <div class="education-timeline">
+        <div class="edu-item">
+          <div class="edu-icon"><i class="fa-solid fa-user-graduate"></i></div>
+          <div class="edu-card">
+            <h3>
+              Bachelor of Technology - Artificial Intelligence and Data Science
+            </h3>
+            <p class="edu-place">M.Kumarasamy College of Engineering, Karur</p>
+            <p class="edu-year">2023 – 2027</p>
+            <span class="edu-badge">CGPA: 8.26 (Till Sem 6)</span>
+          </div>
+        </div>
+
+        <div class="edu-item">
+          <div class="edu-icon"><i class="fa-solid fa-school"></i></div>
+          <div class="edu-card">
+            <h3>Higher Secondary Course</h3>
+            <p class="edu-place">
+              Government Higher Secondary School, Kattuputhur
+            </p>
+            <p class="edu-year">2023</p>
+            <span class="edu-badge">86.33%</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS SECTION ================= -->
+    <section class="section" id="skills">
+      <h2><i class="fa-solid fa-code"></i> What Defines Me</h2>
+      <div class="skills-container">
+        <!-- Programming -->
+        <div class="skill-card">
+          <div class="skill-header">
+            <i class="fa-solid fa-laptop-code"></i>
+            <h3>Language Proficiency</h3>
+          </div>
+          <ul class="skill-list">
+            <li>
+              <span>Java</span>
+              <div class="skill-bar">
+                <div class="skill-progress" style="width: 70%"></div>
+              </div>
+              <span class="skill-level">Practical</span>
+            </li>
+            <li>
+              <span>SQL</span>
+              <div class="skill-bar">
+                <div class="skill-progress" style="width: 70%"></div>
+              </div>
+              <span class="skill-level">Working Knowledge</span>
+            </li>
+            <li>
+              <span>Python</span>
+              <div class="skill-bar">
+                <div class="skill-progress" style="width: 50%"></div>
+              </div>
+              <span class="skill-level">Foundation</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Tools -->
+        <div class="skill-card">
+          <div class="skill-header">
+            <i class="fa-solid fa-screwdriver-wrench"></i>
+            <h3>Tools & Software</h3>
+          </div>
+          <div class="skill-tags">
+            <span>IBM Cognos BI</span>
+            <span>IBM SPSS Modeler</span>
+            <span>XAMPP</span>
+            <span>Firebase</span>
+            <span>MySQL</span>
+            <span>Git & GitHub</span>
+          </div>
+        </div>
+
+        <!-- Soft Skills -->
+        <div class="skill-card">
+          <div class="skill-header">
+            <i class="fa-solid fa-users"></i>
+            <h3>Beyond Technical</h3>
+          </div>
+          <div class="soft-skills">
+            <span>Problem Solving</span>
+            <span>Analytical Thinking</span>
+            <span>Collaborative Mindset</span>
+            <span>Adaptive Learning</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS SECTION ================= -->
+    <section class="section" id="projects">
+      <h2><i class="fa-solid fa-diagram-project"></i> Projects</h2>
+      <p class="section-intro">
+        A selection of projects where I used code and data to solve real-world
+        problems.
+      </p>
+      <div class="projects-slider">
+        <button
+          class="projects-arrow projects-prev"
+          type="button"
+          aria-label="Previous projects"
+        >
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+
+        <div class="projects-window">
+          <div class="cards projects-track">
+            <!-- Project 1 -->
+            <div class="project-card">
+              <div class="project-carousel">
+                <img src="payroll.png" alt="Payroll Management" />
+              </div>
+              <div class="project-content">
+                <h3>Payroll Management System</h3>
+                <p class="project-subtitle-inline">
+                  Web-Based Application | Full Stack Project
+                </p>
+                <p>
+                  A complete payroll automation system with attendance tracking,
+                  leave management, salary calculation, and payslip generation.
+                </p>
+                <div class="tech-tags">
+                  <span>Web Application</span>
+                </div>
+                <div class="project-actions">
+                  <a
+                    href="https://github.com/Preethikumar26/Payroll-Management-System"
+                    class="github-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="fa-brands fa-github"></i> GitHub</a
+                  >
+                  <button
+                    class="details-btn"
+                    data-title="Payroll Management System"
+                    data-project="payroll"
+                    data-description="A web-based Payroll Management System designed to automate employee salary processing end-to-end. It manages employee profiles, attendance, leave records, tax and deduction rules, and generates professional payslips with accurate gross, deductions, and net pay. The system reduces manual work and errors while giving both admin and employees a clear, transparent view of payroll data."
+                    data-tools="HTML,CSS,PHP,MySQL"
+                    data-software="XAMPP"
+                    data-screenshots="1.png,2.png,3.png,4.png,5.png,6.png,7.png,8.png,9.png,10.png"
+                  >
+                    <i class="fa-solid fa-circle-info"></i> Details
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card">
+              <div class="project-carousel">
+                <video autoplay muted loop playsinline>
+                  <source src="flight.mp4" type="video/mp4" />
+                  Your browser does not support the video tag.
+                </video>
+              </div>
+              <div class="project-content">
+                <h3>Airline Flight Delay Prediction</h3>
+                <p class="project-subtitle-inline">
+                  Data-Driven Application | Analytics Project
+                </p>
+                <p>
+                  Spark-based model to predict flight delays using historical
+                  and weather data.
+                </p>
+                <div class="tech-tags">
+                  <span>Spark-Based Web Application</span>
+                </div>
+                <div class="project-actions">
+                  <a
+                    href="https://github.com/Preethikumar26/Flight-Delay-Prediction-FlyUp-"
+                    class="github-link"
+                    ><i class="fa-brands fa-github"></i> GitHub</a
+                  >
+                  <button
+                    class="details-btn"
+                    data-title="Airline Flight Delay Prediction"
+                    data-project="flight"
+                    data-description="A data-driven Flight Delay Prediction System that analyzes historical flight data to predict possible delays and provide insights into delay patterns."
+                    data-tools="Python, PySpark, Apache Spark, Flask, Spark MLlib"
+                    data-software="Visual Studio Code, Spark Web UI"
+                    data-screenshots="a.png,b.png,c.png,d.png,e.png,f.png"
+                  >
+                    <i class="fa-solid fa-circle-info"></i> Details
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card">
+              <div class="project-carousel">
+                <img src="Trend.jpg" alt="Trend in Aisle" />
+              </div>
+              <div class="project-content">
+                <h3>Trend in the Aisle – Food Retail Analytics</h3>
+                <p>
+                  Food retail analytics dashboard for seasonal demand and
+                  inventory optimization.
+                </p>
+                <div class="tech-tags">
+                  <span>Analytics Dashboard</span>
+                </div>
+                <div class="project-actions">
+                  <a
+                    href="https://github.com/Preethikumar26/Trends-In-The-Aisle-Food-"
+                    class="github-link"
+                    ><i class="fa-brands fa-github"></i> GitHub</a
+                  >
+                  <button
+                    class="details-btn"
+                    data-title="Trend in the Aisle"
+                    data-project="trend"
+                    data-description="A Food Retail Analytics Dashboard that analyzes sales data to reveal customer preferences, seasonal demand, and product performance for better inventory planning."
+                    data-tools="HTML,CSS,IBM Cognos,CSV Data"
+                    data-software="IBM Cognos Analytics"
+                    data-screenshots="b1.png,b2.png,b3.png,b4.png"
+                  >
+                    <i class="fa-solid fa-circle-info"></i> Details
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="project-card">
+              <div class="project-carousel palm-carousel">
+                <img class="palm-thumb" src="palm.jpg" alt="PalmEra" />
+              </div>
+              <div class="project-content">
+                <h3>PalmEra: A Farmer Friendly Assistance App for Oil Palm Farmers</h3>
+                <p class="project-subtitle-inline">
+                  Smart agriculture app for oil palm farmers
+                </p>
+                <p>
+                  Guidance, land suitability, scheme info, and voice support in
+                  one simple app.
+                </p>
+                <div class="tech-tags">
+                  <span>Mobile Application</span>
+                </div>
+                <div class="project-actions">
+                  <a
+                    href="https://github.com/Preethikumar26/PalmEra"
+                    class="github-link"
+                    ><i class="fa-brands fa-github"></i> GitHub</a
+                  >
+                  <button
+                    class="details-btn"
+                    data-title="PalmEra"
+                    data-project="palmera"
+                    data-description="PalmEra is a farmer-friendly assistance app designed to support oil palm farmers with cultivation guidance, land suitability analysis, government scheme awareness, and voice-based assistance. It focuses on improving farmer awareness and decision-making through a simple and user-friendly digital platform. Firebase is used for real-time data handling and content management, while hardware functionality is demonstrated through simulation-based integration."
+                    data-tools="Kotlin, Firebase Authentication, Firebase Realtime Database"
+                    data-software="Android Studio,Firebase Console,Wokwi"
+                    data-screenshots="palm1.jpeg, palm2.jpeg"
+                  >
+                    <i class="fa-solid fa-circle-info"></i> Details
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 5 -->
+            <div class="project-card">
+              <div class="project-carousel">
+                <img src="xox.jpg" alt="Tic Tac Toe Game" />
+              </div>
+              <div class="project-content">
+                <h3>Tic Tac Toe Game</h3>
+                <p class="project-subtitle-inline">
+                  Logic-Based Game | Java GUI Project
+                </p>
+                <p>
+                  An interactive Tic Tac Toe game built using Java and Swing,
+                  with player-vs-player and AI modes, score tracking, rounds,
+                  and game statistics.
+                </p>
+                <div class="tech-tags">
+                  <span>Java Application</span>
+                </div>
+                <div class="project-actions">
+                  <a
+                    href="https://github.com/Preethikumar26/Tic-Tac-Toe-Game"
+                    class="github-link"
+                    ><i class="fa-brands fa-github"></i> GitHub</a
+                  >
+                  <button
+                    class="details-btn"
+                    data-title="Tic Tac Toe Game"
+                    data-project="tictac"
+                    data-description="A Tic Tac Toe Game built using Java and Swing with an interactive interface, supporting both two-player mode and AI opponent for strategic gameplay."
+                    data-tools="Java,Java Swing"
+                    data-software="Eclipse,XAMPP,Firebase,Java Runtime Environment (JRE)"
+                    data-screenshots="A (1).png,A (2).png,A (3).png,A (4).png,A (5).png,A (6).png"
+                  >
+                    <i class="fa-solid fa-circle-info"></i> Details
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button
+          class="projects-arrow projects-next"
+          type="button"
+          aria-label="Next projects"
+        >
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+      </div>
+      <div class="projects-toggle-wrap">
+        <button
+          id="toggleProjectsView"
+          class="projects-toggle-btn"
+          type="button"
+        >
+          View All Projects
+        </button>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE SECTION ================= -->
+    <section class="section" id="experience">
+      <h2><i class="fa-solid fa-briefcase"></i>Exposure</h2>
+      <p class="section-intro">
+        Hands-on experiences that helped me turn classroom concepts into
+        practical skills.
+      </p>
+      <div class="experience-wrapper">
+        <!-- Left: Experience Card -->
+        <div class="cards">
+          <div class="exp-card">
+            <div class="exp-icon">
+              <i class="fa-solid fa-laptop-code"></i>
+            </div>
+            <h3>Web Development Intern</h3>
+            <h4>Frontline Tech Innovation, Karur</h4>
+            <p>
+              Gained hands-on experience building responsive web pages and
+              applying core frontend development concepts.
+            </p>
+
+            <!-- Skill Tags -->
+            <div class="skill-tags">
+              <span class="skill-tag">HTML</span>
+              <span class="skill-tag">CSS</span>
+              <span class="skill-tag">JavaScript</span>
+            </div>
+
+            <div class="exp-footer">
+              <span class="exp-duration">15 Days Internship</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Technology Logos Section -->
+        <div class="logos-column">
+          <div class="tech-logos-container">
+            <div class="tech-logo-card frontend-card" data-tooltip="HTML">
+              <div class="logo-wrapper">
+                <i class="fa-brands fa-html5" aria-hidden="true"></i>
+              </div>
+            </div>
+
+            <div class="tech-logo-card web-card" data-tooltip="CSS">
+              <div class="logo-wrapper">
+                <i class="fa-brands fa-css3-alt" aria-hidden="true"></i>
+              </div>
+            </div>
+
+            <div
+              class="tech-logo-card responsive-card"
+              data-tooltip="JavaScript"
+            >
+              <div class="logo-wrapper">
+                <i class="fa-brands fa-js" aria-hidden="true"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CERTIFICATIONS SECTION ================= -->
+    <section class="section" id="certifications">
+      <h2><i class="fa-solid fa-certificate"></i>Credentials</h2>
+      <p class="section-intro">
+        Each certification represents a step forward in my technical journey..!
+      </p>
+      <div class="cert-grid">
+        <div class="cert-card" data-img="wipro.png">
+          <i class="fa-solid fa-award"></i>
+          <span>Wipro(TalentNext) Certificate</span>
+          <i class="fa-solid fa-eye view-cert"></i>
+        </div>
+        <div class="cert-card" data-img="iot.png">
+          <i class="fa-solid fa-award"></i>
+          <span>NPTEL – Industry 4.0 & IIoT | 71%</span>
+          <i class="fa-solid fa-eye view-cert"></i>
+        </div>
+        <div class="cert-card" data-img="cissco.png">
+          <i class="fa-solid fa-award"></i>
+          <span>Cisco – Endpoint Security</span>
+          <i class="fa-solid fa-eye view-cert"></i>
+        </div>
+        <div
+          class="cert-card"
+          data-img="spark1.png,spark2.png,scala.png,ss.png"
+        >
+          <i class="fa-solid fa-award"></i>
+          <span>Spark & Scala Fundamentals</span>
+          <i class="fa-solid fa-eye view-cert"></i>
+        </div>
+        <div class="cert-card" data-img="dv.png">
+          <i class="fa-solid fa-award"></i>
+          <span>IBM – Data Visualization with Python</span>
+          <i class="fa-solid fa-eye view-cert"></i>
+        </div>
+        <div class="cert-card" data-img="pm.png,pma.png">
+          <i class="fa-solid fa-award"></i>
+          <span>IBM – Predictive Modelling Fundamentals</span>
+          <i class="fa-solid fa-eye view-cert"></i>
+        </div>
+        <div class="cert-card" data-img="bi.png,sql.png">
+          <i class="fa-solid fa-award"></i>
+          <span>IBM – BI, SQL and Relational Databases 101</span>
+          <i class="fa-solid fa-eye view-cert"></i>
+        </div>
+        <div class="cert-card" data-img="junior.jpeg,senior.jpeg">
+          <i class="fa-solid fa-award"></i>
+          <span>Typewriting – English Junior & Senior Grade | Distinction</span>
+          <i class="fa-solid fa-eye view-cert"></i>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= KEY HIGHLIGHTS SECTION ================= -->
+    <section class="section" id="highlights">
+      <h2><i class="fa-solid fa-star"></i> Key Highlights</h2>
+      <p>
+        A few milestone moments that reflect innovation, teamwork, and the
+        confidence to turn ideas into meaningful outcomes.
+      </p>
+      <div class="highlights-slider">
+        <button
+          class="highlights-arrow highlights-prev"
+          type="button"
+          aria-label="Previous highlights"
+        >
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+
+        <div class="highlights-window">
+          <div class="highlights-track">
+            <article class="highlight-card">
+              <div class="highlight-visual sih-visual">
+                <div class="highlight-visual-inner">
+                  <span class="highlight-badge">SIH 2025</span>
+                  <i class="fa-solid fa-lightbulb"></i>
+                  <strong>Drop2Life</strong>
+                </div>
+              </div>
+              <div class="highlight-content">
+                <h3>SIH Participation 2025</h3>
+                <p>
+                  Built a real-world solution within a limited time frame,
+                  focusing on innovation and practical impact. Worked
+                  collaboratively as a team to design and complete the prototype
+                  efficiently.
+                </p>
+                <div class="highlight-actions">
+                  <button
+                    class="details-btn"
+                    type="button"
+                    data-project="sih"
+                    data-title="SIH Participation 2025"
+                    data-subtitle="Innovation Project | Civic-Tech Solution"
+                    data-description="Developed DropToLife, a civic-tech solution to improve rural water management by enabling citizens to report issues digitally and helping authorities resolve them in a structured, trackable way."
+                    data-tools="Civic-Tech,Problem Solving,Teamwork,Prototype Development"
+                    data-software="Smart India Hackathon Portal,GPS Mapping,Analytics Dashboard,Presentation"
+                    data-screenshots=""
+                  >
+                    <i class="fa-solid fa-circle-info"></i> Details
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="highlight-card highlight-card-accent">
+              <div class="highlight-visual prize-visual">
+                <div class="highlight-visual-inner">
+                  <span class="highlight-badge">Ideas Showcase</span>
+                  <i class="fa-solid fa-trophy"></i>
+                  <strong>Drop2Life won First Prize</strong>
+                </div>
+              </div>
+              <div class="highlight-content">
+                <h3>First Prize in Idea Camp</h3>
+                <p>
+                  Drop2Life evolved from a collaborative idea into an award
+                  winning innovation, securing First Place at our college Ideas
+                  Showcase. .
+                </p>
+                <div class="highlight-actions">
+                  <button
+                    class="details-btn"
+                    type="button"
+                    data-project="ideacamp"
+                    data-title="First Prize in Idea Camp"
+                    data-description="What began as a simple conversation developed into Drop2Life, an idea our team presented with purpose, clarity, and confidence. The concept was recognized with First Prize at the college Ideas Showcase and received a cash award of Rs. 1500. This achievement reflected strong teamwork, mentor support, and the department's encouragement toward student innovation."
+                    data-tools="Innovation,Presentation,Team Achievement,Idea Development"
+                    data-software="Ideas Showcase,Pitching,Team Coordination,Mentorship"
+                    data-screenshots=""
+                  >
+                    <i class="fa-solid fa-circle-info"></i> Details
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="highlight-card">
+              <div class="highlight-visual sih-visual">
+                <div class="highlight-visual-inner">
+                  <span class="highlight-badge">LocalHive</span>
+                  <i class="fa-solid fa-file-lines"></i>
+                  <strong>IEEE Conference Publication</strong>
+                </div>
+              </div>
+              <div class="highlight-content">
+                <h3>IEEE Conference Publication</h3>
+                <p>
+                  Presented our conference paper as part of a collaborative
+                  research effort, strengthening my technical writing, analysis,
+                  and presentation skills.
+                </p>
+                <div class="highlight-actions">
+                  <button
+                    class="details-btn"
+                    type="button"
+                    data-project="ieee"
+                    data-title="IEEE Conference Publication"
+                    data-description="A platform designed to simplify finding and booking local service providers by improving trust, accessibility, and user convenience. It offers a structured solution for service discovery and efficient management."
+                    data-tools="HTML,CSS,PHP,MySQL"
+                    data-software="XAMPP,phpMyAdmin,Web Browser"
+                    data-screenshots="conference.png"
+                  >
+                    <i class="fa-solid fa-circle-info"></i> Details
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="highlight-card highlight-card-accent">
+              <div class="highlight-visual prize-visual">
+                <div class="highlight-visual-inner">
+                  <span class="highlight-badge">Nimirndhu Nil</span>
+                  <i class="fa-solid fa-rocket"></i>
+                  <strong>PalmEra Hackathon Journey</strong>
+                </div>
+              </div>
+              <div class="highlight-content">
+                <h3>Nimirndhu Nil Hackathon</h3>
+                <p>
+                  Showcased a full innovation journey from bootcamp learning to
+                  a working prototype, with mentor sessions, business-model
+                  refinement, and jury presentation.
+                </p>
+                <div class="highlight-actions">
+                  <button
+                    class="details-btn"
+                    type="button"
+                    data-project="nimirndhu"
+                    data-title="Nimirndhu Nil Hackathon"
+                    data-description="Regional Level Qualifier for Nimirndhu Nil Hackathon 2025–2026, where PalmEra was developed as a digital decision support solution for sustainable oil palm farming. The journey included a 3-day regional bootcamp at SSM College, Dindigul, master trainer and expert mentoring sessions, problem and solution refinement, working prototype development, FPO-based processing and value addition exploration, startup validation, pitching, entrepreneurship, and 3 certificates recognizing participation, bootcamp learning, and the innovation journey."
+                    data-tools="Innovation,Hackathon Journey,Prototype Development,Bootcamp Learning"
+                    data-software="Mentoring Sessions,Pitching,Startup Validation,Jury Presentation"
+                    data-screenshots=""
+                  >
+                    <i class="fa-solid fa-circle-info"></i> Details
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <button
+          class="highlights-arrow highlights-next"
+          type="button"
+          aria-label="Next highlights"
+        >
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+      </div>
+      <div class="highlights-toggle-wrap">
+        <button
+          id="toggleHighlightsView"
+          class="highlights-toggle-btn"
+          type="button"
+        >
+          View All Highlights
+        </button>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section class="section" id="contact">
+      <h2><i class="fa-solid fa-envelope"></i> Get In Touch</h2>
+
+      <div class="contact-container">
+        <div class="contact-card">
+          <i class="fa-solid fa-envelope"></i>
+          <a href="mailto:preethi272605@gmail.com">Email</a>
+        </div>
+        <div class="contact-card highlight">
+          <i class="fa-brands fa-github"></i>
+          <a href="https://github.com/Preethikumar26" target="_blank">GitHub</a>
+        </div>
+        <div class="contact-card">
+          <i class="fa-brands fa-linkedin"></i>
+          <a
+            href="https://www.linkedin.com/in/preethi-k-7a5320290"
+            target="_blank"
+            >LinkedIn</a
+          >
+        </div>
+      </div>
+    </section>
+    <!-- ================= PROJECT DETAILS MODAL ================= -->
+    <div class="project-modal" id="projectModal">
+      <div class="project-modal-box">
+        <span class="project-close">&times;</span>
+
+        <div class="project-modal-header">
+          <h2 class="project-modal-title">Project Details</h2>
+        </div>
+
+        <div class="project-modal-layout">
+          <div class="project-modal-left">
+            <h3 id="projectTitle"></h3>
+            <div id="projectTitleTag" class="project-title-pill"></div>
+            <p id="projectSubtitle" class="project-subtitle"></p>
+            <p id="projectDescription"></p>
+          </div>
+
+          <div class="project-modal-right">
+            <div id="projectOutcomeSection"></div>
+            <h4 id="modalRightHeading">Screenshots</h4>
+            <div class="project-shot-carousel" id="projectScreenshots"></div>
+            <div
+              id="projectScreenshotLabel"
+              class="project-screenshot-label"
+            ></div>
+            <div class="project-shot-controls">
+              <button
+                id="projectShotPrev"
+                class="project-shot-btn"
+                type="button"
+              >
+                <i class="fa-solid fa-chevron-left"></i>
+              </button>
+              <button
+                id="projectShotNext"
+                class="project-shot-btn"
+                type="button"
+              >
+                <i class="fa-solid fa-chevron-right"></i>
+              </button>
+            </div>
+            <div id="projectJourneySection"></div>
+            <div class="project-modal-meta project-modal-meta-right">
+              <div class="project-tech-block">
+                <h4>Technologies</h4>
+                <ul id="projectTools"></ul>
+              </div>
+              <div class="project-software-block">
+                <h4>Software</h4>
+                <ul id="projectSoftware"></ul>
+              </div>
+            </div>
+            <div class="project-modal-actions" id="projectActions">
+              <a
+                href="#"
+                target="_blank"
+                id="projectPaperLink"
+                class="project-action-btn project-action-primary"
+              >
+                <i class="fa-solid fa-file-lines"></i>
+                View IEEE Paper
+              </a>
+              <a
+                href="#"
+                target="_blank"
+                id="projectGithubLink"
+                class="project-action-btn project-action-outline"
+              >
+                <i class="fa-brands fa-github"></i>
+                View Project Code
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- ================= CERTIFICATE MODAL ================= -->
+    <div class="cert-modal" id="certModal">
+      <div class="cert-modal-box">
+        <span class="cert-close">&times;</span>
+        <button
+          class="cert-nav cert-prev"
+          type="button"
+          aria-label="Previous certificate"
+        >
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <img id="certPreview" src="" alt="Certificate" />
+        <button
+          class="cert-nav cert-next"
+          type="button"
+          aria-label="Next certificate"
+        >
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+
+    <footer class="site-footer">
+      <p>From concept to code by <span>@Preethi💜...!!</span></p>
+    </footer>
+  </body>
+</html>
